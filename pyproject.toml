@@ -7,7 +7,11 @@ authors = [
     { name = "Lukas Estay", email = "lukasestay18@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+]
 
 [project.scripts]
 hand-on-ml = "hand_on_ml:main"
